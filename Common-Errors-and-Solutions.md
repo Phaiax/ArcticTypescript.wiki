@@ -13,3 +13,5 @@
             "!./node_modules/**/*.ts"
         ]
     }
+
+ * reload the project: Goto Anything (`ctrl + shift + p`) -> `Arctic Typescript: Reopen ...`
